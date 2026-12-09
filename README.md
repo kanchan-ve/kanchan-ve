@@ -58,20 +58,20 @@ I'm a fresher and aspiring software developer from Gurugram. I enjoy learning by
 
 ---
 
-## GitHub and LeetCode
+## GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kanchan-ve&show_icons=true&theme=tokyonight&hide_border=true" alt="Kanchan's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanchan-ve&layout=compact&theme=tokyonight&hide_border=true" alt="Kanchan's most-used languages" />
 
-<br />
 
-<img src="https://streak-stats.demolab.com?user=kanchan-ve&theme=tokyonight&hide_border=true" alt="Kanchan's GitHub contribution streak" />
 
-<br />
 
-[![LeetCode profile: Kanchan Verma (@kanchan-ve)](https://img.shields.io/badge/LeetCode-Kanchan%20Verma-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/kanchan-ve/)
+
+
+
+
+
+<table><tr><td width="50%" align="center"><h3>Languages I Use</h3><a href="https://github.com/anuraghazra/github-readme-stats"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanchan-ve&layout=compact&theme=tokyonight&hide_border=true" alt="Kanchan's top languages" /></a></td><td width="50%" align="center"><h3>My LeetCode Profile</h3><a href="https://leetcode.com/u/kanchan-ve/"><img src="https://img.shields.io/badge/LeetCode-Kanchan%20Verma-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="Kanchan Verma on LeetCode" /></a></td></tr><tr><td colspan="2" align="center"><h3>My GitHub Journey</h3><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kanchan-ve&theme=nord_bright" alt="Kanchan's GitHub profile summary" /></td></tr><tr><td width="50%" align="center"><h3>Contribution Streak</h3><img src="https://streak-stats.demolab.com?user=kanchan-ve&theme=tokyonight&hide_border=true&background=0D1117&cacheBust=1" alt="Kanchan's GitHub contribution streak" /></td><td width="50%" align="center"><h3>Activity Graph</h3><img src="https://github-readme-activity-graph.vercel.app/graph?username=kanchan-ve&theme=tokyo-night&hide_border=true&bg_color=0D1117" alt="Kanchan's GitHub activity graph" /></td></tr></table>
 
 </div>
 
