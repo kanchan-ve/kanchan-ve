@@ -20,7 +20,7 @@
 
 I'm a fresher and aspiring software developer from Gurugram. I enjoy learning by building practical projects, exploring frontend development, and strengthening my problem-solving skills.
 
-- 🌱 Learning Java, C, and Python
+- 🌱 Learning Java and Python
 - 💻 Building with HTML, CSS, JavaScript, and React
 - 🧠 Improving my data structures and algorithms skills
 - 🔭 Exploring full-stack development through personal projects
