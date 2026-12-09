@@ -10,7 +10,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-kanchan--ve-181717?style=for-the-badge&logo=github)](https://github.com/kanchan-ve)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kanchan%20Verma-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kanchan-ve)
-[![LeetCode](https://img.shields.io/badge/LeetCode-yjzwHQv9Lb-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/yjzwHQv9Lb/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Kanchan%20Verma-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/kanchan-ve/)
 
 </div>
 
@@ -71,7 +71,7 @@ I'm a fresher and aspiring software developer from Gurugram. I enjoy learning by
 
 <br />
 
-<img src="https://leetcard.jacoblin.cool/yjzwHQv9Lb?theme=dark&font=Inter&ext=heatmap" alt="Kanchan's LeetCode stats" />
+[![LeetCode profile: Kanchan Verma (@kanchan-ve)](https://img.shields.io/badge/LeetCode-Kanchan%20Verma-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/kanchan-ve/)
 
 </div>
 
