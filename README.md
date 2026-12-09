@@ -1,0 +1,84 @@
+<div align="center">
+
+<a href="https://github.com/kanchan-ve">
+  <img src="https://github.com/kanchan-ve.png" width="120" alt="Kanchan Verma's GitHub avatar" />
+</a>
+
+# Hi, I'm Kanchan Verma 👋
+
+### Aspiring Software Developer | Learning, building, and improving every day
+
+[![GitHub](https://img.shields.io/badge/GitHub-kanchan--ve-181717?style=for-the-badge&logo=github)](https://github.com/kanchan-ve)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kanchan%20Verma-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kanchan-ve)
+[![LeetCode](https://img.shields.io/badge/LeetCode-yjzwHQv9Lb-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/yjzwHQv9Lb/)
+
+</div>
+
+---
+
+## About Me
+
+I'm a fresher and aspiring software developer from Gurugram. I enjoy learning by building practical projects, exploring frontend development, and strengthening my problem-solving skills.
+
+- 🌱 Learning Java, C, and Python
+- 💻 Building with HTML, CSS, JavaScript, and React
+- 🧠 Improving my data structures and algorithms skills
+- 🔭 Exploring full-stack development through personal projects
+
+---
+
+## Featured Projects
+
+| Project | What it is | Link |
+| --- | --- | --- |
+| **Task Manager Full Stack** | A React, Node.js, Express, and Oracle SQL task manager with CRUD features and REST APIs. | [Live demo](https://task-manager-fullstack-nine-sigma.vercel.app) · [Repository](https://github.com/kanchan-ve/task-manager-fullstack) |
+| **AI Interview Platform** | A mock interview app with interview questions, resume analysis, and AI-powered feedback. | [Repository](https://github.com/kanchan-ve/ai-interview-platform-main) |
+| **AI Resume Screening System** | A Python project for AI-assisted resume screening. | [Repository](https://github.com/kanchan-ve/ai-resume-screening-system) |
+| **Calculator** | A browser-based calculator project. | [Repository](https://github.com/kanchan-ve/Calculator) |
+| **Background Changer** | A small project for changing page backgrounds. | [Repository](https://github.com/kanchan-ve/bg-changer) |
+
+---
+
+## Tech I'm Learning and Using
+
+<div align="center">
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-404D59?style=for-the-badge&logo=express&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle_SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+
+</div>
+
+---
+
+## GitHub and LeetCode
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=kanchan-ve&show_icons=true&theme=tokyonight&hide_border=true" alt="Kanchan's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanchan-ve&layout=compact&theme=tokyonight&hide_border=true" alt="Kanchan's most-used languages" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=kanchan-ve&theme=tokyonight&hide_border=true" alt="Kanchan's GitHub contribution streak" />
+
+<br />
+
+<img src="https://leetcard.jacoblin.cool/yjzwHQv9Lb?theme=dark&font=Inter&ext=heatmap" alt="Kanchan's LeetCode stats" />
+
+</div>
+
+---
+
+<div align="center">
+
+Thanks for visiting! I'm always learning and looking forward to building useful things. ✨
+
+</div>
